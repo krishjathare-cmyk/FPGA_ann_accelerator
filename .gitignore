@@ -1,0 +1,17 @@
+# ModelSim / Questa generated files
+work/
+*.wlf
+wlft*
+transcript
+*.cr.mti
+
+# Backup and editor files
+*.bak
+*.tmp
+~$*
+
+# Python / notebook generated files
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
